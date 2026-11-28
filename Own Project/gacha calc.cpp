@@ -10,9 +10,7 @@ int main(){
     srand(time(0));
     int randomNumber = rand() % 100 +1;
 
-    for(int x; x!=100; x++){
-
-    }
+    cout << "Random number: " << setw(10) << randomNumber;
 
     return 0;
 }
