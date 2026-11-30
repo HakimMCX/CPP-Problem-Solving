@@ -11,17 +11,17 @@ int main(){
 
     cout << "The sum is ";
 
-    for(int i=a; i!=b+1; i++){
-        if(i==b){
-            cout << i;
-            sum+=i;
-            break;
-        }
-        cout << i << " + ";
-        sum+=i;
+    for(a; a!=b+1; a++){
+        // if(a==b){
+        //     cout << a;
+        //     sum+=a;
+        //     break;
+        // }
+        cout << a << " + ";
+        sum+=a;
     }
 
-    cout << " = " << sum; 
+    cout << "\b\b\b = " << sum; 
     
     return 0;
 }
