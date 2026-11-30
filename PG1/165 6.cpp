@@ -4,25 +4,31 @@ using namespace std;
 
 int main(){
     char type;
-    int page;
+    int page, flag=1;
     float uCost, tCost;
     
-    cout << "Enter [1=Coloured|2=Black&White]: ";
-    cin.get(type);
-    cout << "Enter the total of pages: ";
-    cin >> page;
+    
+    while(flag!=6){
+        cout << "\nEnter choice of printing: (1/2):";
+        cin >> type;
+        cin.ignore();
+        cout << "Enter total page: ";
+        cin >> page;
+    
+        if(type=='1'){
+            uCost=0.5;
+        }else if(type=='2'){
+            uCost=0.2;
+        }else{
+            "Please enter the right value!";
+        }
+    
+        tCost=page*uCost;
+    
+        cout << "Total: RM" << fixed << setprecision(2) << tCost;
 
-    if(type=='1'){
-        uCost=0.5;
-    }else if(type=='2'){
-        uCost=0.2;
-    }else{
-        "Please enter the right value!";
+        flag++;
     }
 
-    tCost=page*uCost;
-
-    cout << "The total printing cost: RM" << fixed << setprecision(2) << tCost;
-    
     return 0;
 }
