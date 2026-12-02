@@ -14,17 +14,18 @@ int main(){
     }
 
     if(mark>=80){
-        cout << "Grade: A";
+        grade = 'A';
     }else if(mark>=60){
-        cout << "Grade: B";
+        grade = 'B';
     }else if(mark>=50){
-        cout << "Grade: C";
+        grade = 'C';
     }else if(mark>=40){
-        cout << "Grade: D";
+        grade = 'D';
     }else{
-        cout << "Grade: F";
+        grade = 'F';
     }
 
+    cout << "Grade: " << grade;
     
     return 0;
 }
