@@ -23,7 +23,7 @@ int main(){
             fail++;
         }
         sum+=mark;
-
+            //d
         x++;
     }
 
