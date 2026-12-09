@@ -16,7 +16,7 @@ int main(){
 
     cout << fixed << setprecision(2) << "...................................\nCELCIUS           FAHRENHEIT\n...................................\n";
     do{
-        fah = 9/5 * cel + 32;
+        fah = 9.00/5 * cel + 32;
         cout << cel << "                   " << fah << endl;
         cel+=inc;
         start++;
