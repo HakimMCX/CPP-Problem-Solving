@@ -10,7 +10,7 @@ int main(){
 	cout << "Enter type of couse: ";
 	cin >> course;
 	cout << "Enter number of persons attending the course: ";
-	cin num;
+	cin >> num;
 	
 	return 0;
 }
