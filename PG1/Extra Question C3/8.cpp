@@ -38,7 +38,7 @@ int main(){
         cin >> opt;
     }while(opt=='Y' || opt=='y');
 
-    cout << "You need to pay: RM" << total;
+    cout << "You need to pay: RM" << total; //mcx
 
     return 0;
 }
