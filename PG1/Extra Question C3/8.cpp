@@ -10,9 +10,9 @@ int main(){
 
     cout << "Welcome to GD Printing\n";
     cout << "\t1 Colored" << setw(30) << "RM0.50/page\n";
-    cout << "\t2 Black & White" << setw(30) << "RM0.20/page\n";
-    cout << "\t3 Photocopy" << setw(30) << "RM0.10/page\n";
-    cout << "\t4 Scanning" << setw(30) << "RM0.30/page\n";
+    cout << "\t2 Black & White" << setw(24) << "RM0.20/page\n";
+    cout << "\t3 Photocopy" << setw(28) << "RM0.10/page\n";
+    cout << "\t4 Scanning" << setw(29) << "RM0.30/page\n";
     
     do{
         cout << "Enter your choice: ";
