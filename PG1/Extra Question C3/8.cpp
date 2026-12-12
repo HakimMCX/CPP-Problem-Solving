@@ -6,7 +6,7 @@ using namespace std;
 int main(){
     int choice, page;
     char opt;
-    float uPrice, total;
+    float uPrice, total = 0;
 
     cout << "Welcome to GD Printing\n";
     cout << "\t1 Colored" << setw(30) << "RM0.50/page\n";
@@ -19,7 +19,7 @@ int main(){
         cin >> choice;
 
         while(choice<1 || choice>4){
-            cout << "Please enter again: ";
+            cout << "Invalid code! Please enter again: ";
             cin >> choice;
         }
         
@@ -30,15 +30,16 @@ int main(){
             case 1: uPrice=0.5; break;
             case 2: uPrice=0.2; break;
             case 3: uPrice=0.1; break;
-            case 4: uPrice=0.3; break;
-            default: cout << "Invalid code!";
+            case 4: uPrice=0.3;
         }
 
-        cout << "Continue? (Y/y): ";
+        total+=page*uPrice;
+
+        cout << "\nContinue? (Y/y): ";
         cin >> opt;
     }while(opt=='Y' || opt=='y');
 
-    cout << "You need to pay: RM" << total; //mcx
+    cout << setprecision(2) << fixed << "You need to pay: RM" << total*(1+GST); //mcx
 
     return 0;
 }
