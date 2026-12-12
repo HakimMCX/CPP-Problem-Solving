@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-int main(){
+int main(){ //NOT DONE YET
 	string course;
 	int num;
 	float fee, totalfee, totalMealA, totalCost;
