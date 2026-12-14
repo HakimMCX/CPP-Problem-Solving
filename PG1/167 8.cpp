@@ -32,8 +32,6 @@ int main(){
         total+=subTotal;
         
         cout << "Subtotal for this order: RM" << subTotal << endl << endl;
-
-        // cin.ignore();
     
         cout << "Do you want to continue ordering? (Yes/No): ";
         cin >> flag;
