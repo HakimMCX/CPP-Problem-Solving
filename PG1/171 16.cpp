@@ -3,9 +3,9 @@
 using namespace std;
 
 int main(){
-    char flag;
-    int code, hour, tHour;
-    float bill, sPrice, hPrice;
+    char flag, code;
+    int hour;
+    float bill, hPrice;
     
     cout << "Welcome to Streamyx Bill's Calculator\n";
 
@@ -17,32 +17,28 @@ int main(){
             cout << "Invalid code!\n";
 
             cout << "Enter package subscription code: ";
-            
-            cin.ignore();
             cin >> code;
         }
-
-        switch(code){
-            case 'A': sPrice=44; hPrice=2; tHour=10; break;
-            case 'B': sPrice=55; hPrice=1; tHour=20; break;
-            case 'C': sPrice=66; hPrice=0; tHour=0;
-        }
-
+        
         cout << "Enter hours: ";
         cin >> hour;
-
+        
         while(hour<0){
             cout << "Invalid hours!\n";
-
-            cout << "Enter package subscription code: ";
-            cin >> code;
+            
+            cout << "Enter hours: ";
+            cin >> hour;
         }
-
-        bill=sPrice+(hour-tHour)*sPrice;
+        
+        switch(code){
+            case 'A': bill=44+((hour-10)*2); break;
+            case 'B': bill=55+((hour-20)*1); break;
+            case 'C': bill=66;
+        }
 
         cout << fixed << setprecision(2) << "\nYour bill is RM" << bill;
 
-        cout << "\nDo you want to continue? ";
+        cout << "\n\nDo you want to continue? ";
         cin >> flag;
 
     }while(flag=='Y' || flag=='y');
