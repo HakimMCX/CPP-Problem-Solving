@@ -31,8 +31,20 @@ int main(){
         }
         
         switch(code){
-            case 'A': bill=44+((hour-10)*2); break;
-            case 'B': bill=55+((hour-20)*1); break;
+            case 'A': 
+                if(hour<10){
+                    bill=44;
+                }else{
+                    bill=44+((hour-10)*2);
+                }
+                break;
+            case 'B': 
+                if(hour<20){
+                    bill=55;
+                }else{
+                    bill=55+((hour-20)*1);
+                }
+                break;
             case 'C': bill=66;
         }
 
