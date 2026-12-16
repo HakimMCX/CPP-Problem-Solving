@@ -1,4 +1,5 @@
 #include <iostream>
+#include <iomanip>
 using namespace std;
 
 int main(){
@@ -26,7 +27,12 @@ int main(){
     cout << "Enter the cost for 1 box: RM";
     cin >> uCost;
 
+    money=totalBox*uCost;
 
+    cout << fixed << setprecision(2) << "\nTotal quantity of boxes sold: " << totalBox;
+    cout << "\nTotal volunteers involved: " << vlr;
+    cout << "\nTotal money made: RM" << money;
+    cout << "\nThe average number of boxes sold by each volunteer is " << totalBox/vlr;
     
     return 0;
 }
