@@ -20,10 +20,10 @@ int main(){
             cout << "fail\n";
         }
 
-        // if(score>=temp){
+        // if(score>temp){
         //     max=score;
         // }
-        // if(score<=temp){
+        // if(score<temp){
         //     min=score;
         // }
 
