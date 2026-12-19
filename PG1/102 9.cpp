@@ -7,7 +7,7 @@ int main(){
 	string name;
 	float monthlySalary, overtimeHour, totalPay, totalTime;
 	
-	cout << "Name: ";
+	cout << "Name:  ";
 	getline(cin, name);
 	
 	cout << "Monthly salary: ";
