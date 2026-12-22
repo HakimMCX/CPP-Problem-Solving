@@ -39,7 +39,7 @@ int main(){
     cout << "\nTotal money made: RM" << money;
     cout << "\nThe average number of boxes sold by each volunteer is " << totalBox/vlr;
     cout << "\nThe highest quantity of boxes sold is " << maxBox << " by " << maxName;
-    cout << endl << maxName << " will donate RM" << maxBox*uCost*0.10 << " to a charity organisation";
+    cout << endl << maxName << " will donate RM" << maxBox*uCost*0.10 << " to a charity organisation"; //dw
     
     return 0;
 }
