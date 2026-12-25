@@ -21,7 +21,7 @@ int main(){
 	
 	cout << fixed << setprecision(2) << "The monthly salary is RM" << monthlySalary << endl;
 	cout << "Overtime claim is RM " << totalTime << endl;
-	cout << name << ", your total pay for this month is RM " << totalPay;
+	cout << name << ",  your total pay for this month is RM " << totalPay;
 	
 	return 0;
 }
