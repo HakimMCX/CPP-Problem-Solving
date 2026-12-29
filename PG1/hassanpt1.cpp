@@ -33,7 +33,7 @@ int main(){
         break;
 
     case 3:
-        uPrice=3.2
+        uPrice=3.2;
     }
 
     cout << "Enter quantity: ";
