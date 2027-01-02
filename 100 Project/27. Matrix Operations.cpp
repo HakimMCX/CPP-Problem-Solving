@@ -4,7 +4,8 @@ using namespace std;
 
 int main(){
     //27. Matrix Operations
-    //Read two matrices (up to 5×5) and perform addition and multiplication. Check that dimensions are compatible before multiplying and print a clear error if not.
+    //Read two matrices (up to 5×5) and perform addition and multiplication. 
+    //Check that dimensions are compatible before multiplying and print a clear error if not.
 
     int row, col;
     int num = 5;

@@ -7,14 +7,18 @@ int main(){
     //Count and print the number of swaps and passes. 
     //Use a boolean parameter to choose ascending or descending order.
 
+    int count=0, opt;
     int unsortedList[10] = {24, 14, 82, 67, 52, 91, 21, 54, 98, 72};
 
     int size = sizeof(unsortedList) / sizeof(unsortedList[0]);
         
+    cout << "Enter sorting order [1=Ascending | 2=Descending]: ";
+
     for(int i=0; i < size-1; i++){
         for(int j=0; j < size-1; j++){
             if(unsortedList[j]>unsortedList[j+1]){
                 swap(unsortedList[j], unsortedList[j+1]);
+                count++;
             }
         }
     }
@@ -22,6 +26,8 @@ int main(){
     for(int i=0; i < size; i++){
         cout << unsortedList[i] << " ";
     }
+
+    cout << "\n\nThe number of swap: " << count;
 
     return 0;
 }
